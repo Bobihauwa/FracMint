@@ -1,0 +1,60 @@
+{
+  "name": "fracmint",
+  "version": "0.1.0",
+  "description": "Blockchain-powered platform for fractional ownership of high-value real estate and tangible assets",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "libs/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "test:watch": "turbo run test:watch",
+    "test:coverage": "turbo run test:coverage",
+    "test:integration": "jest --config=tests/integration/jest.config.js",
+    "test:e2e": "playwright test",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "type-check": "turbo run type-check",
+    "clean": "turbo run clean",
+    "db:migrate": "cd apps/backend && npm run db:migrate",
+    "db:seed": "cd apps/backend && npm run db:seed",
+    "contracts:deploy:testnet": "cd contracts && clarinet deploy --testnet",
+    "contracts:deploy:mainnet": "cd contracts && clarinet deploy --mainnet",
+    "contracts:test": "cd contracts && clarinet test",
+    "contracts:docs": "cd contracts && clarinet docs",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:build": "docker-compose build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "turbo": "^1.10.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "@playwright/test": "^1.40.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fracmint/fracmint.git"
+  },
+  "keywords": [
+    "blockchain",
+    "real-estate",
+    "fractional-ownership",
+    "stacks",
+    "defi",
+    "tokenization"
+  ],
+  "author": "FracMint Team",
+  "license": "MIT"
+}
