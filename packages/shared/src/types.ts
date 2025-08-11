@@ -146,6 +146,22 @@ export interface Proposal {
   createdAt: Date;
 }
 
+// On-chain governance mapping (simplified)
+export interface OnChainProposal {
+  proposalId: number;
+  assetId: number;
+  title: string;
+  description: string;
+  startHeight: number;
+  endHeight: number;
+  forVotes: number;
+  againstVotes: number;
+  abstainVotes: number;
+  finalized: boolean;
+  passed: boolean;
+  quorum: number;
+}
+
 export enum ProposalType {
   ASSET_SALE = 'asset_sale',
   RENOVATION = 'renovation',
