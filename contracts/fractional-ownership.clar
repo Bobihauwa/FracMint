@@ -1,6 +1,5 @@
 ;; Relocated fractional ownership contract (original in src/) - unchanged logic
 
-(impl-trait .fractional-ownership.trait)
 
 ;; FracMint Fractional Ownership Contract
 ;; This contract manages the tokenization and fractional ownership of real-world assets
